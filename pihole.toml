@@ -1,7 +1,7 @@
-# Pi-hole configuration file (v6.9)
+# Pi-hole configuration file (v6.9.1)
 # Encoding: UTF-8
 # This file is managed by pihole-FTL
-# Last updated on 2026-12-17 11:30:11 CST
+# Last updated on 2026-12-21 13:38:15 CST
 
 [dns]
   # Upstream DNS Servers to be used by Pi-hole. If this is not set, Pi-hole will not
@@ -366,6 +366,10 @@
 
   [dns.blocking]
     # Should FTL block queries?
+    #
+    # A temporary status set with a timer is kept in memory only and ends when FTL
+    # restarts. If the requested mode is the one this setting already holds, the setting
+    # is changed to the opposite mode, which applies once the timer has elapsed.
     #
     # Allowed values are:
     #     true or false
